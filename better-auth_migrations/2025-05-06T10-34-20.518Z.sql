@@ -1,0 +1,1 @@
+create table `twoFactor` (`id` varchar(36) not null primary key, `secret` text not null, `backupCodes` text not null, `userId` varchar(36) not null references `user` (`id`));
